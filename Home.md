@@ -1,1 +1,1 @@
-Welcome to the konnon wiki!
+kanon是一套基于springCloud 1.5.x开发的前后台分离情景下的后台企业快速开发框架
