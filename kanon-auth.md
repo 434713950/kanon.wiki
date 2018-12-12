@@ -1,1 +1,1 @@
-auth.sign.key jwt认证用的签名key
+`auth.sign.key` jwt认证用的签名key
