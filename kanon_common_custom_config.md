@@ -1,7 +1,11 @@
+### 认证请求相关的配置
 `auth.ignore.urls` 请求的路径白名单，配合认证使用  
 `auth.ignore.clients` 请求的服务id白名单，配合认证使用
 `server.auth.name` 认证服务的服务名    （必须）
 `server.upms.name` 通用权限服务的服务名    （必须）
+
+***
+### 配置swagger-ui展示信息
 `swagger2.api.title` swagger2接口界面的标题  
 `swagger2.api.description` swagger2接口界面的描述  
 `swagger2.api.serviceUrl` swagger2接口界面的项目访问路径  
